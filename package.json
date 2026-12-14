@@ -1,0 +1,11 @@
+{
+  "name": "nano-ws-hub",
+  "version": "1.0.0",
+  "description": "Zero-dependency RFC 6455 WebSocket server and room pub/sub hub with HTTP broadcast API",
+  "main": "src/ws.js",
+  "bin": { "nano-ws": "bin/cli.js" },
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "keywords": ["websocket", "rfc6455", "pubsub", "rooms", "realtime", "zero-dependency"],
+  "license": "MIT",
+  "engines": { "node": ">=20.0.0" }
+}
